@@ -6,10 +6,12 @@ Please document import aspects of the analysis tools here.
 Be brief, but clear.
 
 More detailed documentation is here:
+
 https://docs.google.com/document/d/1-t6IVIgW5v4c1h8NEXOttyI2ro-rJ3YPysrXIUM2zxo/edit
 
 # Logbook: 
 Commissioning log book: 
+
 in.xfel.eu/elog/SQS+Proposal+2430/ 
 
 # Offline:  
@@ -85,6 +87,7 @@ Shows pressures, experiment, change voltages, yada, yada
 
 Commissioning experiment: 
 `/gpfs/exfel/exp/SQS/201921/p002430`
+
 Methane cluster experiment: 
 `/gpfs/exfel/exp/SQS/201802/p002176`
 
