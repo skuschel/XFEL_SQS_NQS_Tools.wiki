@@ -14,9 +14,11 @@ Commissioning log book: in.xfel.eu/elog/SQS+Proposal+2430/
 The offline analysis is done on the DESY Maxwell servers. The Maxwell servers cannot be accessed from the terminals in the control room. They may be accessed from your laptop.
 
 ## Instructions for logging in and setting up enviroment:
+```bash
 ssh -Y USERNAME@bastion.desy.de
 ssh -Y max-exfl  
 module load exfel exfel_anaconda3
+```
 
 ## Cloning data analysis git repository:
 git clone /gpfs/exfel/exp/SQS/201921/p002430/usr/Software/kuschelware.git
