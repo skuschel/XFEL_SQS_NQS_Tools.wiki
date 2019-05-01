@@ -51,6 +51,11 @@ git push
 Once these changes are done. 
 Your code will be available to everyone using the git repo.
 
+To grab newest analysis, type ```git pull```
+
+We are having issues with permission. 
+In case of permissions issues, execute `chmod g+rws -R /.../GITDIRECTORY`
+
 # Online:
 ## Access:
 The online analysis is done from the terminals in the hutch.
