@@ -21,7 +21,9 @@ module load exfel exfel_anaconda3
 ```
 
 ## Cloning data analysis git repository:
+```bash
 git clone /gpfs/exfel/exp/SQS/201921/p002430/usr/Software/kuschelware.git
+```
 
 This is a local repo that we’ll push to the online git repo at the end of the experiment.
 
@@ -32,9 +34,11 @@ http://max-jhub.desy.de/
 As you add materials / analysis code, update the README.md with documentation for your script. Also add inline documentation for what your code is doing.
 
 Once you are done with updates, execute the following commands:
+```bash
 git add NEWFILE
 git commit -a -m “Message documenting changes”
 git push
+```
 
 Once these changes are done. Your code will be available to everyone using the git repo.
 
