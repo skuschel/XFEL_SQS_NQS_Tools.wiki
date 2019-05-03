@@ -14,6 +14,10 @@ Commissioning log book:
 
 in.xfel.eu/elog/SQS+Proposal+2430/ 
 
+Moving runs to maxwell server:
+
+https://in.xfel.eu/metadata/proposals
+
 # Offline:  
 ## SSH Access:
 The offline analysis is done on the DESY Maxwell servers. 
