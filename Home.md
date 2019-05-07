@@ -131,6 +131,15 @@ Displays a green (okay) or red (bad) image if a run contains the correct datastr
 
 Run like `./xfelmay2019-offlineDAQalive.sh PATH_TO_EXPERIMENT START_RUN`
 
+## Possible problems and solutions
+### Missing keyword arg
+In the event the above scripts crash with a missing keyword argument exception, then it is likely that the name of a detector changed in the DAQ. 
+
+Output of xfelmay2019-offlineDAQalive will turn red in this event.
+
+To diagnose, run
+`karabo-bridge-glimpse tcp://10.253.0.142:6666` to look for the new detector name. Then the libraries in `kuschelware/xfelmay2019` need to be updated with the new path / key combinations to specify detectors.
+
 ## Phillipe stuff (Needs better documentation):
 Copy his stuff
 ```bash
