@@ -51,10 +51,10 @@ This is a local repo that we’ll push to the online git repo at the end of the 
 
 ## Setting up analysis:
 navigate to the git directory, and run
-'''bash
+```bash
 chmod +x INSTALL.sh
 ./INSTALL.sh
-'''
+```
 
 ## Jupyterhub access:
 http://max-jhub.desy.de/
