@@ -44,7 +44,7 @@ git clone /gpfs/exfel/exp/SQS/201921/p002430/usr/Software/kuschelware.git
 
 For community experiment:
 ```bash
-git clone /gpfs/exfel/exp/SQS/201921/p002430/usr/Software/kuschelware.git
+git clone /gpfs/exfel/exp/SQS/201802/p002176/usr/Software/kuschelware.git
 ```
 
 This is a local repo that we’ll push to the online git repo at the end of the experiment.
@@ -169,6 +169,14 @@ Methane cluster experiment:
 `/scratch` : scratch directory for intermittent files during processing
 
 `/usr` : longer term storage for analysis files
+
+# Sample data
+Look in
+`/gpfs/exfel/exp/SQS/201802/p002176/scratch`
+
+Runs 266-268 scan the chamber height.
+Run 393 is a long scan with TOF and MCP at static conditions.
+Run 445 has TOF and MCP.
 
 # Useful references:
 Karabo (python) 
