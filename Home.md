@@ -103,17 +103,32 @@ PATH points to H5 file or  run directory of H5s
 PORT some computer port greater than 1000
 
 ## Useful scripts for online analysis
-### xfelmay20190-bgcalc.py
-Calculates the background on the camera.
+Located in `kuschelware/scripts`. 
+
+### xfelmay2019-bgcalc.py
+Calculates the background on the TOF.
+
+Run as `./xfelmay2019-bgcalc.py STREAM tof`
+
+where STREAM='live' or 'tcp://127.0.0.1:PORT' and PORT is the PORT from the karabo-bridge.
 
 ### xfelmay2019-imagepreview.py
 Display brightest image of the last 50, the background subtracted image, and the intensity integrated image over real time.
 
+Run as `./xfelmay2019-imagepreview.py STREAM`
+
+where STREAM='live' or 'tcp://127.0.0.1:PORT' and PORT is the PORT from the karabo-bridge.
+
 ### xfelmay2019-toflive.py
 Display live and averaged tof trace, as well as the ROI integrated TOF trace over real time.
 
+Run as `./xfelmay2019-toflive.py STREAM`
+
+where STREAM='live' or 'tcp://127.0.0.1:PORT' and PORT is the PORT from the karabo-bridge.
+
 ### xfelmay2019-offlineDAQalive.sh
 Displays a green (okay) or red (bad) image if a run contains the correct datastreams.
+
 Run like `./xfelmay2019-offlineDAQalive.sh PATH_TO_EXPERIMENT START_RUN`
 
 ## Phillipe stuff (Needs better documentation):
