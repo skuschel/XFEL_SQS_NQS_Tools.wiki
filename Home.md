@@ -14,6 +14,11 @@ Commissioning log book:
 
 in.xfel.eu/elog/SQS+Proposal+2430/ 
 
+Community experiment log book: 
+https://in.xfel.eu/elog/SQS+Proposal+2176/
+
+in.xfel.eu/elog/SQS+Proposal+2430/ 
+
 Moving runs to maxwell server:
 
 https://in.xfel.eu/metadata/proposals
@@ -28,15 +33,28 @@ They may be accessed from your laptop.
 ```bash
 ssh -Y USERNAME@bastion.desy.de
 ssh -Y max-exfl  
-module load exfel exfel_anaconda3
+module load anaconda3/5.2
 ```
 
 ## Cloning data analysis git repository:
+For comissioning:
+```bash
+git clone /gpfs/exfel/exp/SQS/201921/p002430/usr/Software/kuschelware.git
+```
+
+For community experiment:
 ```bash
 git clone /gpfs/exfel/exp/SQS/201921/p002430/usr/Software/kuschelware.git
 ```
 
 This is a local repo that we’ll push to the online git repo at the end of the experiment.
+
+## Setting up analysis:
+navigate to the git directory, and run
+'''bash
+chmod +x INSTALL.sh
+./INSTALL.sh
+'''
 
 ## Jupyterhub access:
 http://max-jhub.desy.de/
@@ -70,14 +88,33 @@ Open terminal
 
 Replace ## with: 36 for hutch, 30-35 when hutch has beam.
 
-## Setting up data steam:
+Upon logging in 
+
+## Pulling GIT repo and installing the analysis files
+Follow directions identical to the offline installation.
+
+## Setting up data steam to fake online stream:
 ```bash
-module load exfel exfel_anaconda3
-karabo-bridge-serve-files -h PATH PORT
+module load anaconda3/5.2
+karabo-bridge-serve-files PATH PORT
 ```
 
-PATH points to H5 file
+PATH points to H5 file or  run directory of H5s
 PORT some computer port greater than 1000
+
+## Useful scripts for online analysis
+### xfelmay20190-bgcalc.py
+Calculates the background on the camera.
+
+### xfelmay2019-imagepreview.py
+Display brightest image of the last 50, the background subtracted image, and the intensity integrated image over real time.
+
+### xfelmay2019-toflive.py
+Display live and averaged tof trace, as well as the ROI integrated TOF trace over real time.
+
+### xfelmay2019-offlineDAQalive.sh
+Displays a green (okay) or red (bad) image if a run contains the correct datastreams.
+Run like `./xfelmay2019-offlineDAQalive.sh PATH_TO_EXPERIMENT START_RUN`
 
 ## Phillipe stuff (Needs better documentation):
 Copy his stuff
